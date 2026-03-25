@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Successful</title>
+  <!-- Beautiful Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+  <!-- Dynamic glowing mesh background inherited from style.css -->
+  <div class="bg-gradient"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <div class="hero-container">
+    <!-- Reusing the hero-card styles from the home page for a perfect success modal -->
+    <div class="hero-card" style="animation: floatIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; border-color: rgba(16, 185, 129, 0.3); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(16, 185, 129, 0.2);">
+      
+      <!-- Green Success Icon Theme -->
+      <div class="icon-wrapper" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(5, 150, 105, 0.1)); border-color: rgba(16, 185, 129, 0.4); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);">
+        <span class="icon">🎉</span>
+      </div>
+      
+      <!-- Overriding the gold gradient to a success green gradient -->
+      <h1 class="hero-title" style="background: linear-gradient(135deg, #34d399, #10b981); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Thank You!</h1>
+      
+      <p class="hero-subtitle" style="font-size: 1.3rem; color: #fff;">Your order has been placed successfully.</p>
+      <p class="hero-subtitle" style="margin-top: -2rem; font-size: 1.05rem;">We'll start preparing your food right away!</p>
+      
+      <!-- Green Success Button -->
+      <a href="home.html" class="order-btn-link">
+        <button class="hero-btn" style="background: linear-gradient(135deg, #10b981, #059669); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3); color: #fff;">
+          Back to Home <span class="btn-arrow">→</span>
+        </button>
+      </a>
+
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinese Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+  <form action="user details.html">
+    <div class="menu-container">
+      <div class="menu-text">
+        <h1>Chinese Dishes</h1>
+        <a href="category.html" class="back-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back to Categories
+        </a>
+      </div>
+
+      <div class="menu-categories">
+        <div class="dish-card">
+          <img src="noodles.jpg" alt="Noodles">
+          <h2>Noodles</h2>
+          <div class="quantity">
+            <span>QUANTITY</span>
+            <input type="number" min="0" value="0">
+          </div>
+        </div>
+        <div class="dish-card">
+          <img src="momos.jpg" alt="Momos">
+          <h2>Momos</h2>
+          <div class="quantity">
+            <span>QUANTITY</span>
+            <input type="number" min="0" value="0">
+          </div>
+        </div>
+        <div class="dish-card">
+          <img src="Chinese Fried Rice.jpg" alt="Fried Rice">
+          <h2>Fried Rice</h2>
+          <div class="quantity">
+            <span>QUANTITY</span>
+            <input type="number" min="0" value="0">
+          </div>
+        </div>
+
+        <!-- Spring Rolls -->
+        <div class="dish-card">
+          <img src="spring rolls.jpg" alt="Spring Rolls">
+          <h2>Spring Rolls</h2>
+          <div class="quantity">
+            <span>QUANTITY</span>
+            <input type="number" min="0" value="0">
+          </div>
+        </div>
+        <button type="submit" class="submit-btn" style="margin-top: 1.5rem;">Place Order →</button>
+      </div>
+    </div>
+  </form>
+</body>
+</html>

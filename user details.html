@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Your Order</title>
+  <!-- Beautiful Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+  <!-- Dynamic glowing mesh background inherited from style.css -->
+  <div class="bg-gradient"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <div class="checkout-container">
+    <div class="form-card">
+      <div class="form-header">
+        <svg width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="url(#gold-gradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="checkout-icon">
+          <defs>
+            <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fbbf24" />
+              <stop offset="100%" stop-color="#f59e0b" />
+            </linearGradient>
+          </defs>
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+        <h1 class="form-title">Delivery Details</h1>
+        <p class="form-subtitle">Where should we send your delicious food?</p>
+      </div>
+
+      <form action="thankyou.html" class="checkout-form">
+        <div class="input-box">
+          <label>Full Name</label>
+          <input type="text" placeholder="e.g. John Doe" required>
+        </div>
+
+        <div class="input-box">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="e.g. +1 234 567 890" required>
+        </div>
+
+        <div class="input-box">
+          <label>Delivery Address</label>
+          <textarea placeholder="Enter your full street address, apartment number, etc." required rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn checkout-btn">
+          Confirm Booking <span class="btn-arrow">→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
